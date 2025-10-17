@@ -29,7 +29,7 @@ jobs:
           context: ./PetBackend
           file: ./PetBackend/backend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/2300033794/docker-petbackend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-petbackend:latest
 
       - name: Build and push frontend image
         uses: docker/build-push-action@v5
@@ -37,4 +37,4 @@ jobs:
           context: ./PetFrontend
           file: ./PetFrontend/frontend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/2300033794/docker-petfrontend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-petfrontend:latest
